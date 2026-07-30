@@ -1,5 +1,5 @@
-from dy import DouyinDownloader
-from bli import BilibiliDownloader
+from dy_downloader import DouyinDownloader
+from bli_downloader import BilibiliDownloader
 import sys
 from core.text_utils import link_clear
 

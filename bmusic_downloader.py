@@ -3,7 +3,7 @@ import time
 
 import requests
 
-from bli import BilibiliDownloader
+from bli_downloader import BilibiliDownloader
 from core.constants import BILI_HEADERS
 from core.text_utils import clean_filename
 

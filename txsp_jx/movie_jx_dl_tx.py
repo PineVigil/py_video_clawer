@@ -177,7 +177,7 @@ def download_txsp_jx(video_url: str, save_dir: str = "tvideo"):
 if __name__ == "__main__":
     # 默认测试链接
     DEFAULT_URL = (
-        "https://v.qq.com/x/cover/tk3l27paq7sqr0z/p0036mrfj8h.html"
+        "https://v.qq.com/x/cover/fhe2h7sop52qzza/l0020h13orj.html"
     )
 
     if len(sys.argv) > 1:
