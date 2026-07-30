@@ -1,13 +1,15 @@
-import requests
-import os
 import json
+import os
 import re
+import subprocess
 import sys
 import time
-import subprocess
+
+import requests
+
 from core.constants import BILI_HEADERS
-from core.text_utils import clean_filename, link_clear
 from core.downloader_base import BaseDownloader
+from core.text_utils import clean_filename, link_clear
 
 
 class BilibiliDownloader(BaseDownloader):

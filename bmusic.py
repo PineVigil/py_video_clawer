@@ -1,6 +1,8 @@
-import requests
+import re
 import time
-import re  # 用来清洗标签
+
+import requests
+
 from bli import BilibiliDownloader
 from core.constants import BILI_HEADERS
 from core.text_utils import clean_filename

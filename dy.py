@@ -61,7 +61,7 @@ class DouyinDownloader(BaseDownloader):
         return title, v_url
 
     # 保存视频
-    def save_video(self, clean_title, v_url):
+    def save(self, clean_title, v_url):
         self.ensure_dir("video")
         file_path = f"video\\{clean_title}.mp4"
         try:
@@ -83,7 +83,7 @@ class DouyinDownloader(BaseDownloader):
         v_title, v_url = self.get_info(data)
         print(f"视频简介：{v_title},\n视频直链：{v_url}")
         clean_title = clean_filename(v_title)
-        self.save_video(clean_title, v_url)
+        self.save(clean_title, v_url)
 
 
 def run_dy_download(clear_link):
