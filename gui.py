@@ -1,6 +1,7 @@
 import html
 import os
 import sys
+import time
 from contextlib import redirect_stdout, redirect_stderr
 from io import StringIO
 
@@ -100,10 +101,14 @@ class BatchMusicWorker(QObject):
                     if not videos:
                         print(f"未搜索到「{output_name}」的结果，跳过。")
                         continue
+                    time.sleep(2)  # 搜索与下载之间延时，避免请求过快
                     bvid = videos[0]['bvid']
                     url = f"https://www.bilibili.com/video/{bvid}"
                     print(f"正在下载：{url}")
                     downloader.download_by_url(url, output_name=output_name)
+                    if i < total:
+                        print("等待 3 秒后继续下一首...")
+                        time.sleep(3)  # 每首之间延时，避免被B站限流
                 print(f"\n批量下载完成！")
             self.finished.emit()
         except Exception as e:
