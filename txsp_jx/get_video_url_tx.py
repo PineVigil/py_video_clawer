@@ -1,13 +1,8 @@
 from DrissionPage import ChromiumPage
 import json
-import os
-import sys
 import time
 import requests
 from urllib.parse import urljoin
-
-# 确保从项目根目录运行时能找到 core 模块
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from core.constants import TX_HEADERS
 
 #获取请求的数据包
@@ -61,8 +56,7 @@ def get_episode_data(json_data):
 
 if __name__ == '__main__':
     all_url_list=[]
-    first_url = 'https://v.qq.com/x/cover/324olz7ilvo2j5f/i00350r6rf4.html'
-    #first_url = 'https://v.qq.com/x/cover/mzc00200djsz2lc/v4101x7kpg5.html'
+    first_url = 'https://v.qq.com/x/cover/mzc00200djsz2lc/v4101x7kpg5.html'
     all_url_list.append(first_url)
     count_episode,len_tabs,first_data=get_total(first_url=first_url)
     dp = ChromiumPage()

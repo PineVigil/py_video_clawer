@@ -23,9 +23,9 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
     QWidget,
 )
-from dy_downloader import DouyinDownloader
-from bli_downloader import BilibiliDownloader
-from bmusic_downloader import BilibiliMusicDownloader, bilibili_search, clean_html
+from dy import DouyinDownloader
+from bli import BilibiliDownloader
+from bmusic import BilibiliMusicDownloader, bilibili_search, clean_html
 from core.text_utils import link_clear
 
 
